@@ -1,0 +1,6 @@
+{
+  "name": "LexForge — Cross-Jurisdictional Regulatory Conflict Resolver",
+  "description": "Evidence-driven multi-agent legal-engineering platform that retrieves verbatim statutory citations, detects cross-jurisdictional regulatory conflicts, generates compliant technical architectures, and simulates regulatory amendments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
